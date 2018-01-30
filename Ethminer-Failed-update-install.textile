@@ -1,8 +1,8 @@
-06:01 PM ethos@4dcbbc /home/ethos # sudo update-miner
+@06:01 PM /home/ethos # sudo update-miner
 Usage: "update-miner <miner>"
 Example: "update-miner sgminer-gm"
 Valid miners: ccminer cgminer-skein claymore claymore-xmr claymore-zcash dstm-zcash ewbf-zcash ethminer optiminer-zcash sgminer-gm
-06:01 PM ethos@4dcbbc  /home/ethos # sudo update-miner ethminer
+06:01 PM/home/ethos # sudo update-miner ethminer
 Tue Jan 30 00:02:12 UTC 2018 Starting miner update ethminer to none on 4dcbbc
 .tar: This does not look like a tar archive
 
@@ -248,3 +248,4 @@ tar: Error is not recoverable: exiting now
 .cp: cannot stat ‘/tmp/extract/*/.Xauthority’: No such file or directory
 .cp: cannot stat ‘/tmp/extract/*/.xinitrc’: No such file or directory
 .cp: cannot stat ‘/tmp/extract/*/.xsession-errors’: No such file or directory
+@
